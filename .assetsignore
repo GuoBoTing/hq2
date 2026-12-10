@@ -1,0 +1,9 @@
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+zeabur.json
+README.md
+DEPLOY.md
+*.ai
+image/temp.jpg
