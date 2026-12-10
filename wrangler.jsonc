@@ -6,6 +6,7 @@
     "directory": "./"
   },
   "routes": [
-    { "pattern": "hq2.com.tw", "custom_domain": true }
+    { "pattern": "hq2.com.tw", "custom_domain": true },
+    { "pattern": "www.hq2.com.tw", "custom_domain": true }
   ]
 }
